@@ -1,0 +1,3 @@
+EJECUTAR: C:\xampp\mysql\bin\mysql.exe -u root --database=turnos_medicos -e "SELECT 1;" 2>> mysql_debug.log
+CODIGO: 1
+ODBC ERROR: [HY000] 2003 [MySQL][ODBC 9.7(w) Driver]Can't connect to MySQL server on '127.0.0.1:3306' (10061) 

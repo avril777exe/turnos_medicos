@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.obj
+*.dll
+*.lib
+
+.vscode/
+
+*.db
+*.sqlite
+*.sqlite3
